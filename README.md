@@ -33,6 +33,16 @@
 
 ---
 
+## Screenshots
+
+### Autopilot Studio & Live Highlight Telemetry
+![StreamClipBot Autopilot Studio](docs/screenshots/autopilot-studio.jpg)
+
+### Live Console & Engine Diagnostics
+![StreamClipBot Live Console](docs/screenshots/live-console.png)
+
+---
+
 ## Repository Structure
 
 ```text
@@ -144,7 +154,8 @@ python kaggle_studio/token_manager.py --build-zip
 
 ---
 
-## Disclaimer & License
+## Disclaimer, Author & License
 
+- **Author:** Built & maintained by **[Rahat Hussain (@rahxthussain)](https://github.com/rahxthussain)**.
 - **Fair Use & Platform Terms:** You are solely responsible for ensuring you have rights or permission to clip and publish source broadcasts, and for complying with YouTube, Instagram/Meta, Twitch, and Kick terms of service.
 - **License:** Released under the [MIT License](LICENSE). Includes MIT-licensed components and workflow concepts from [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill).
