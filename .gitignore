@@ -1,0 +1,53 @@
+# Credentials, OAuth tokens, cookies, and personal configs (NEVER commit)
+credentials/*.json
+*.secret*
+client_secrets.json
+client_secret*.json
+token.json
+instagram_credentials.json
+cookies.txt
+config.json
+!credentials/*.example.json
+!*.example.json
+channel_cache.json
+instagram_cache.json
+engine/client_secrets.json
+engine/token.json
+engine/instagram_credentials.json
+engine/cookies.txt
+engine/config.json
+engine/channel_cache.json
+engine/instagram_cache.json
+.env
+
+# Build artifacts & generated runtime directories
+build/
+build/*.zip
+*.zip
+outputs/
+work/
+app/
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Heavy local AI model weights
+engine/models/whisper-base/*.bin
+engine/models/*.bin
+
+# Flutter Windows build & tooling caches
+desktop_app/.dart_tool/
+desktop_app/build/
+desktop_app/windows/flutter/ephemeral/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log

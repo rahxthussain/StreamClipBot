@@ -1,0 +1,14 @@
+# Core StreamClipBot Engine & Studio Dependencies
+yt-dlp>=2024.10.0
+faster-whisper>=1.0.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+requests>=2.31.0
+
+# Google OAuth & YouTube Data API v3
+google-api-python-client>=2.120.0
+google-auth-oauthlib>=1.2.0
+
+# StreamClipBot Studio Desktop GUI
+customtkinter>=5.2.0
+pillow>=10.0.0
